@@ -4,7 +4,7 @@ A full-stack bus booking application for Addis Ababa, Ethiopia.
 
 ## Overview
 
-SmartBus Ethiopia is a application that allows passengers to:
+SmartBus Ethiopia is an application that allows passengers to:
 - View real-time bus stations and routes
 - Book bus tickets with seats & standing options
 - Display full Amharic translations (`አማርኛ`)
