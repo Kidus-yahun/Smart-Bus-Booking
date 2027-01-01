@@ -76,4 +76,4 @@ flutter run
 
 ## License
 
-MIT
+[MIT](LICENSE)
